@@ -1,0 +1,8 @@
+torch>=2.0.0
+torchvision>=0.15.0
+gradio>=3.50.0
+tensorboard
+scipy
+tqdm
+matplotlib
+pillow
